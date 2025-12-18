@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/CitySense/static/css/main.f316095b.css",
+    "main.js": "/CitySense/static/js/main.ee42d275.js",
+    "index.html": "/CitySense/index.html",
+    "main.f316095b.css.map": "/CitySense/static/css/main.f316095b.css.map",
+    "main.ee42d275.js.map": "/CitySense/static/js/main.ee42d275.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f316095b.css",
+    "static/js/main.ee42d275.js"
+  ]
+}
